@@ -63,25 +63,13 @@ No missing values are observed in the loaded dataset. Exact duplicate rows are r
 
 ## 3. Repository Structure
 
-Recommended structure:
+structure:
 
 ```text
 .
 ├── Causal_Models_Final_Report.ipynb      # Main executed notebook
-├── Causal_Analysis_Criteo_Final_Report.pdf
-├── Causal_Analysis_Criteo_Final_Report.docx
 ├── README.md
-├── figures/                              # Optional exported plots
-│   ├── balance_smd.png
-│   ├── exclusion_sensitivity.png
-│   ├── cate_deciles_conversion.png
-│   ├── cate_deciles_visit.png
-│   ├── qini_conversion.png
-│   └── qini_visit.png
-└── requirements.txt                      # Optional dependency lock file
 ```
-
-If you are submitting through GitHub, place the notebook, final PDF, and this README at the repository root.
 
 ---
 
